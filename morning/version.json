@@ -1,1 +1,1 @@
-{"versionCode":11,"versionName":"2.0","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk","notes":"晨报 v2.0：时钟改一加风格，时间第一位数字红色，其余不变"}
+{"versionCode":12,"versionName":"2.1","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk","notes":"晨报 v2.1：秒不延迟（系统时钟走秒），红色首位保留，其余不变"}
