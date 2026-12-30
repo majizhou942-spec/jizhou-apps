@@ -1,1 +1,1 @@
-{"versionCode": 54, "versionName": "6.7", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v6.7：修照片识别找线——按真实横线定行数（照片13人、名单19人不再按19行硬切），横竖线逐条投影峰值贴合，自动识别不再因缺人被拒，颜色 decisive 兜底。"}
+{"versionCode": 55, "versionName": "6.8", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v6.8：修复选完照片全自动识别时闪退——自动识别任何异常都回退手动红框不闪退，识别中界面不再同时计算防竞态，姓名/预览/导入空值越界全面加固。"}
