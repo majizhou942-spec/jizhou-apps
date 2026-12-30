@@ -1,1 +1,1 @@
-{"versionCode": 56, "versionName": "6.9", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v6.9：照片识别换 sched 逻辑——整图找横竖格线族定行列不猜框，逐格颜色+数字字形判班，纯本地；修自动框切行、列数并格、手动拖框线位锁。"}
+{"versionCode": 57, "versionName": "7.0", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v7.0：识别重构兼容多月/跨月/不同表头——锚点式表头与动态列映射，左侧列数（工号/姓名/组长/序号/空白）不再写死，标题/手写批注/备注行自动剔除，日期逐列映射（跨月首列上月最后一天单独成段），姓名逐列试认；深蓝/青底按色相分，粉色假期列按白格，整行空白标待核对。10/11/12月与跨月表离线四表验证。纯本地，其他功能未动。"}
