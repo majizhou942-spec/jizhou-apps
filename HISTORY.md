@@ -6,7 +6,8 @@
 
 ## 晨报 morning
 
-- [v6.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：一键同步排班到本地日历；天气按钮合并（最新版）
+- [v6.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：修复全自动识别中间对齐歪、问号多（最新版）
+- [v6.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/d4dda70823ff5c5b3114e9ffa02135f7ef05b151/morning/morning.apk)（2026-12-31）：一键同步排班到本地日历；天气按钮合并
 - [v6.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/55a741b8b2fd489390edea1cfe61f4b8a5a0bd41/morning/morning.apk)（2026-12-31）：排班照片全自动识别，选照片直接预览
 - [v6.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/874e605c69d2cc52f95eafc42dcdb93cd8b08acf/morning/morning.apk)（2026-12-31）：姓名真识别，新人自动新增
 - [v6.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/79280bae3ef10d7a53c47e4f6e4763a4a7a1626d/morning/morning.apk)（2026-12-31）：照片先拉正再识别，倾斜表不粘行
