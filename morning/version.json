@@ -1,1 +1,1 @@
-{"versionCode": 57, "versionName": "7.0", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v7.0：识别重构兼容多月/跨月/不同表头——锚点式表头与动态列映射，左侧列数（工号/姓名/组长/序号/空白）不再写死，标题/手写批注/备注行自动剔除，日期逐列映射（跨月首列上月最后一天单独成段），姓名逐列试认；深蓝/青底按色相分，粉色假期列按白格，整行空白标待核对。10/11/12月与跨月表离线四表验证。纯本地，其他功能未动。"}
+{"versionCode": 58, "versionName": "7.1", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v7.1：修复日历选择弹窗看不到日历列表（说明文字盖掉列表），第一次同步/更换同步日历可正常选本地日历；同类「未出现人员」弹窗一并修复。识别与 v7.0 相同，其他功能未动。"}
