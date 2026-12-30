@@ -1,1 +1,1 @@
-{"versionCode": 59, "versionName": "7.2", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v7.2：修复手动调整被「生成预览」整图自动识别覆盖（拖框/滑块/调线/人员核对后按手动结果采样，整图自动只在选新照片或明确点全自动识别时跑）；修复9月表右边缘裁掉末列右边框时整表左移一列（补虚拟右边框+右侧内容证据），周末绿底按周末底色判班。其他功能未动。"}
+{"versionCode": 60, "versionName": "7.3", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v7.3：日历同步可手动开关提醒——同步时先弹提醒设置（默认关、记住上次选择），打开可选前一天晚上8:00/当天早上7:00/上班前1小时（白班7:00、夜班19:00）/自定义时间，休息日默认不提醒（可单独打开）；关提醒时与以前完全一致，重复同步提醒一并替换不叠加。其他功能未动。"}
