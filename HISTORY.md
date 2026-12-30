@@ -6,7 +6,8 @@
 
 ## 晨报 morning
 
-- [v6.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：修复找线——按真实横线定行数、横竖线逐条贴合，照片缺人不再识别失败（最新版）
+- [v6.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：修复选完照片全自动识别闪退，异常回退手动红框不闪退（最新版）
+- [v6.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/42553748da4039db8fcfb7c5da4fedbb8a85f270/morning/morning.apk)（2026-12-31）：修复找线——按真实横线定行数、横竖线逐条贴合，照片缺人不再识别失败
 - [v6.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/b03904103bba9fc01e228c0d8ef82f41f3dffd9e/morning/morning.apk)（2026-12-31）：诊断导出（原图/校正图/找线结果图/行数列数打包分享）；手动调线每条线可拖动增删
 - [v6.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/1dff458ed86fddedb3ddaca8317fc3cf21b18a3c/morning/morning.apk)（2026-12-31）：全自动识别改找格线定框，横竖线分别检测逐条贴合、不吞行、校验不过回退手动
 - [v6.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/bd124da8da24d609415bab4c591103ac912f876d/morning/morning.apk)（2026-12-31）：修复全自动识别中间对齐歪、问号多
