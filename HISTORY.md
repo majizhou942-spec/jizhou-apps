@@ -1,0 +1,83 @@
+# 历史版本下载
+
+吉宙自用软件（jizhou-apps）每个历史版本的安装包，点版本号直接下载。最新版本在每节最上面，改了什么看 [CHANGELOG.md](CHANGELOG.md)。
+
+> **装旧版注意**：旧版版本号比新版低，**不能直接覆盖安装**，要先卸载现在的版本，再装旧版。卸载会清掉软件数据——**晨报卸载前先在编辑排班页导出排班备份**，装好再导入。平时用最新版就行，在各软件目录下载，或在软件里检查更新。
+
+## 晨报 morning
+
+- [v6.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：一键同步排班到本地日历；天气按钮合并（最新版）
+- [v6.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/55a741b8b2fd489390edea1cfe61f4b8a5a0bd41/morning/morning.apk)（2026-12-31）：排班照片全自动识别，选照片直接预览
+- [v6.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/874e605c69d2cc52f95eafc42dcdb93cd8b08acf/morning/morning.apk)（2026-12-31）：姓名真识别，新人自动新增
+- [v6.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/79280bae3ef10d7a53c47e4f6e4763a4a7a1626d/morning/morning.apk)（2026-12-31）：照片先拉正再识别，倾斜表不粘行
+- [v5.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/247a4df1905cd5884eb32ed34b0457dd54af991f/morning/morning.apk)（2026-12-31）：单项调宽高；格子按真实线切；名字自动排序
+- [v5.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9dc3a5cdb9028a205e94aa3322b8a31d803e4541/morning/morning.apk)（2026-12-31）：修复桌面卡片载入问题
+- [v5.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/89811312e19d7d15ce8f10cad8bc9f06943f31bf/morning/morning.apk)（2026-12-31）：默认撑满；点天气进墨迹、点一周进整月
+- [v5.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/feeba468168e082ae86158c60c7ae50e0d9b0750/morning/morning.apk)（2026-12-31）：秒数倒计时逐秒走；文字更清晰
+- [v5.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/59cdcb2912f483a757c20e650ad6a7aa1f634f28/morning/morning.apk)（2026-12-31）：卡片每一项可自由拖动缩放，保存同步桌面
+- [v5.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/dffa19a4024adfbec0febe83a90b6f0d542fc742/morning/morning.apk)（2026-12-31）：回到 5.0 默认适配加拖动缩放
+- [v5.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/17eefd5e2a05a34398079830fdf78e8446b72b35/morning/morning.apk)（2026-12-31）：修复名单消失与恢复默认
+- [v5.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9c04851a147e4e8eed3d04a05e190b45379fbbeb/morning/morning.apk)（2026-12-31）：卡片任意大小自动缩放
+- [v5.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9821f750c74e9460d8c4710a335a0244d2ded5ab/morning/morning.apk)（2026-12-31）：修其他手机卡片重叠；手动排版调节
+- [v5.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/e49cd9860d452c2a739d74a0d054529dcd21ea93/morning/morning.apk)（2026-12-31）：切换人员保存后全显示该人（默认最佳适配基线）
+- [v4.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/64c58e5c6d940f5806450f78ab7836d8e21dac2a/morning/morning.apk)（2026-12-31）：编辑排班加保存按钮
+- [v4.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/0aa4997c34381fedcd03bd0cfeb2c8797ef76730/morning/morning.apk)（2026-12-31）：修复切换人员跳回本人
+- [v4.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/e6d15aa4c1320bfa214a8a737eac6c0f04963901/morning/morning.apk)（2026-12-31）：修正周末蓝底识别规则，看数字判班
+- [v4.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9399f1a352f6e8381dea93a04b5635c5a26a9077/morning/morning.apk)（2026-12-31）：修复下月按钮；界面留白收紧
+- [v4.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/89d97cd1fba8084270b54f9898c0bf4a9216928c/morning/morning.apk)（2026-12-31）：记住对齐；规律自检；自动备份；界面优化
+- [v4.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/da9d96d361b7a16a181554e67a9203ad688d9e0f/morning/morning.apk)（2026-12-30）：照片放大与拐角放大镜
+- [v4.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/a5722743f297beb4d9584613d5a4872bdad309c8/morning/morning.apk)（2026-12-30）：照片倾斜角度识别优化
+- [v4.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/99d10386cb24ec5e2dd443c575d75f08e94931b1/morning/morning.apk)（2026-12-30）：按月单独重置与导入校对
+- [v4.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/0d22cdb0664aa119bc2adcd6e1091a761a13184e/morning/morning.apk)（2026-12-30）：照片导入识别优化，自动对齐
+- [v4.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/c43bb01e71b7ee5a5dccd3eede1ba775145d172b/morning/morning.apk)（2026-12-30）：软件内自助维护：编辑/规律排/照片导入/备份
+- [v3.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/5b7cc9f1cabaeff1f0a3af271cacee17b29cdf85/morning/morning.apk)（2026-12-30）：三列出勤名单字号放大
+- [v3.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/faf63964533fbf19e4d67eda4427705f1533e71f/morning/morning.apk)（2026-12-30）：补录 12 月 28–30 日全员名单
+- [v3.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/ddf3e7f4e3ea5d22eec14193b15c71bbc82ad030/morning/morning.apk)（2026-12-30）：卡片右侧三列出勤名单（夜|休|白）
+- [v3.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/62d7085a6bbe1693f5909a07f908c1cdd0080e36/morning/morning.apk)（2026-12-30）：中间大字班次放大
+- [v3.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/a15c589b5e141df87b90d7e7e6c5d6ab17d4f675/morning/morning.apk)（2026-12-30）：中间班次行下移
+- [v3.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/eaadb0c826cc21eae139c908179d985c6cf7c544/morning/morning.apk)（2026-12-30）：录入全员白班/夜班/休息名单
+- [v2.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/e3ee82bc33d7e6a2e086102e2a0a81e6817aa58e/morning/morning.apk)（2026-12-30）：整月休息日改绿色
+- [v2.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/24e9fe858dd88c9c707528b6410a95d0a6c990bd/morning/morning.apk)（2026-12-30）：整月排班可切换月份
+- [v2.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/0d01aa4aab8d0a6688d9daf17304838423fd8987/morning/morning.apk)（2026-12-30）：打开直接显示整月排班
+- [v2.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/c32d06b653521747e5dee7d6ef011ceb8f2c6263/morning/morning.apk)（2026-12-30）：重建版；新增整月排班
+- [v2.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9ddd032907ca4f3a61a4b37c38425eab20604e14/morning/morning.apk)（2026-12-30）：原版：休息日期标黄，倒计时放大
+- [v2.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9cfde12f01bc4d4d1737589afe87a5545517cbc7/morning/morning.apk)（2026-12-30）：原版：下次休息改几号休息
+- [v2.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/a20550b77e19cffd3576d0590a67441189e33084/morning/morning.apk)（2026-12-29）：原版
+- [v2.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/dc053442bbee39b31bece7406bd99c2727fdd1fb/morning/morning.apk)（2026-12-29）：原版
+- [v2.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/71452e794318a6d999f76fabd7012b868dead108/morning/morning.apk)（2026-12-29）：原版
+- [v1.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/6fdfcc2d3d497e953de2164bcbaa5ecdcc1737e4/morning/morning.apk)（2026-12-29）：原版
+- [v1.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/a8c7597dc6d961f4714ea3a241dd02550feeb8cf/morning/morning.apk)（2026-12-29）：原版
+- [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9b003c832232f712670fa072c4a7af3a5383e006/morning/morning.apk)（2026-12-29）：原版
+- [v1.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/f1fb7d5ae0568d66b2f4bf8865ecdfef27702f23/morning/morning.apk)（2026-12-29）：原版
+
+## 视频解析 videoparse
+
+- [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk)（最新）：重建版：抖音/X/Instagram 解析下载（最新版）
+- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/cb60f52911db4be8544125376f4c21d1b3ba8585/videoparse/videoparse.apk)（2026-12-29）：原版
+- [v1.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/75a398627b01d804a0ee479cb48489744a58ecfb/videoparse/videoparse.apk)（2026-12-29）：原版
+
+## 时钟天气 clockweather
+
+- [v2.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/clockweather/clockweather.apk)（最新）：修复点不开（最新版）
+- [v2.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9e81773288eaf606215cd030ae10e3c17ecac23d/clockweather/clockweather.apk)（2026-12-31）：界面美化；删悬浮秒针设置；新增检查更新
+
+## 3D壁纸 wallpaper3d
+
+- [v1.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/wallpaper3d/wallpaper3d.apk)（最新）：界面美化；新增检查更新（最新版）
+
+## 吉宙游戏 games
+
+- [v1.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/games/games.apk)（最新）：麻将透视桌面、摇骰子、音乐音效（最新版）
+- [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/4cf01f3b23c779bd8ab00b785c4ded6899ca50b8/games/games.apk)（2026-12-30）：麻将横屏桌面版
+- [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9122ef2b62bf332981bb6d02e43b28cf8bcc4fdf/games/games.apk)（2026-12-30）：五子棋、象棋、麻将单机版
+
+## 图标包 iconpack
+
+- [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/iconpack/iconpack.apk)（最新）：修复编辑图标选择器中 Muse 头像不显示（最新版）
+- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/f52d7dc4456e18b9943d83e8b69a2634c1eef057/iconpack/iconpack.apk)（2026-12-30）：修复 Muse 图标选择页不显示
+- [v1.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/109a5fbe6a59c9bce4df21864d5c4e93476e6f7e/iconpack/iconpack.apk)（2026-12-30）：相册照片做图标
+- [v1.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/36f5edb58261646ca9ba7309f03da78a1639bf38/iconpack/iconpack.apk)（2026-12-30）：修复选择页不显示 Muse 图标
+- [v1.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/91ac2f922dc3292e5ac8aea736277420abc4382b/iconpack/iconpack.apk)（2026-12-30）：新增 Muse 图标；软件内更新
+
+---
+以后每发一版，在本文件对应软件最上面加一条下载链接，并在 CHANGELOG.md 同步加一条更新说明。
