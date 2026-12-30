@@ -6,7 +6,8 @@
 
 ## 晨报 morning
 
-- [v6.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：全自动识别改找格线定框，横竖线分别检测逐条贴合、不吞行、校验不过回退手动（最新版）
+- [v6.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：诊断导出（原图/校正图/找线结果图/行数列数打包分享）；手动调线每条线可拖动增删（最新版）
+- [v6.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/1dff458ed86fddedb3ddaca8317fc3cf21b18a3c/morning/morning.apk)（2026-12-31）：全自动识别改找格线定框，横竖线分别检测逐条贴合、不吞行、校验不过回退手动
 - [v6.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/bd124da8da24d609415bab4c591103ac912f876d/morning/morning.apk)（2026-12-31）：修复全自动识别中间对齐歪、问号多
 - [v6.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/d4dda70823ff5c5b3114e9ffa02135f7ef05b151/morning/morning.apk)（2026-12-31）：一键同步排班到本地日历；天气按钮合并
 - [v6.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/55a741b8b2fd489390edea1cfe61f4b8a5a0bd41/morning/morning.apk)（2026-12-31）：排班照片全自动识别，选照片直接预览
