@@ -1,1 +1,1 @@
-{"versionCode":53,"versionName":"6.6","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk","notes":"晨报 v6.6：诊断导出，手动调线。"}
+{"versionCode": 54, "versionName": "6.7", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v6.7：修照片识别找线——按真实横线定行数（照片13人、名单19人不再按19行硬切），横竖线逐条投影峰值贴合，自动识别不再因缺人被拒，颜色 decisive 兜底。"}
