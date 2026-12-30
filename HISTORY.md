@@ -6,7 +6,8 @@
 
 ## 晨报 morning
 
-- [v7.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：识别重构兼容多月/跨月/不同表头，锚点式动态列映射（最新版）
+- [v7.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：修复日历选择弹窗看不到列表（最新版）
+- [v7.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/d39905c0f9bcce81811079c84a20652178b2a20f74cf90cd1d8ec/morning/morning.apk)（2026-12-31）：识别重构兼容多月/跨月/不同表头，锚点式动态列映射
 - [v6.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/bc7a12eeda0d3d4ab4435d2a20f74cf90cd1d8ec/morning/morning.apk)（2026-12-31）：照片识别换 sched 找线逻辑，修切行/并格/手动线位锁
 - [v6.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/4b1c2f2c6ee4dfc8c8ecf3ad6f1f03bd7a0a3be8/morning/morning.apk)（2026-12-31）：修复选完照片全自动识别闪退，异常回退手动红框不闪退
 - [v6.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/42553748da4039db8fcfb7c5da4fedbb8a85f270/morning/morning.apk)（2026-12-31）：修复找线——按真实横线定行数、横竖线逐条贴合，照片缺人不再识别失败
