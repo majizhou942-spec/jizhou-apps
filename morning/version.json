@@ -1,1 +1,1 @@
-{"versionCode": 55, "versionName": "6.8", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v6.8：修复选完照片全自动识别时闪退——自动识别任何异常都回退手动红框不闪退，识别中界面不再同时计算防竞态，姓名/预览/导入空值越界全面加固。"}
+{"versionCode": 56, "versionName": "6.9", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v6.9：照片识别换 sched 逻辑——整图找横竖格线族定行列不猜框，逐格颜色+数字字形判班，纯本地；修自动框切行、列数并格、手动拖框线位锁。"}
