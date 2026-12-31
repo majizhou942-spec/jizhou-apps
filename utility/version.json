@@ -1,1 +1,1 @@
-{"versionCode":15,"versionName":"1.14","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.14：修直饮水票识别读错——分块整行读全，用量/指数/水费/余额/抄表日期不再读成半截，解析加互证校验。"}
+{"versionCode":16,"versionName":"1.15","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.15：首页自动记账状态卡加「重新扫描」——自动扫描只扫新照片，手动重新扫描清掉已处理标记、回看最近半年相机照片重新识别（最多60张），删了错误记录旧票能重新记上，已记对的靠去重不重复记。"}
