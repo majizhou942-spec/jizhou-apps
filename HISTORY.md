@@ -97,7 +97,11 @@
 
 ## 水气记录 utility
 
-- [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：改名「水气记录」；加自来水（3.52元/方）直饮水（0.16元/升）拍票识别记账（最新版）
+- [v1.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：首页按设计图重做：燃气橙卡、水蓝卡并排、状态卡、大按钮（最新版）
+- [v1.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/f1aa2f9fb1d6a0b6a58c26d58c09a8e2b3e4dc48/utility/utility.apk)（2026-12-31）：只扫相机文件夹，去掉截图入口，水卡余额大字
+- [v1.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/56e5a9d0562708d56b32aa6a0540bfa23b136b64/utility/utility.apk)（2026-12-31）：相册自动捕捉自动记账，首页界面简化
+- v1.2（未发布中间版）：相册自动捕捉自动记账，内容并入 v1.3，无单独下载
+- [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/08c57e32bc4b1376fcdf7a8db7082f55688aadde/utility/utility.apk)（2026-12-31）：改名「水气记录」；加自来水（3.52元/方）直饮水（0.16元/升）拍票识别记账
 - [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9d53a34d1c1eecf34c7d7f8ef3c3f6be8d26f8a9/utility/utility.apk)（2026-12-31）：燃气记录首版：拍表/截图/手动、充值自动推算、今日/本月/今年用量余额
 
 ---
