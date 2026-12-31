@@ -97,7 +97,8 @@
 
 ## 水气记录 utility
 
-- [v1.17](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：下方燃气/自来水/直饮水记录每块只显示最近3条，超过折叠提示还有几条（最新版）
+- [v1.18](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：燃气卡点击与水卡一致，点箭头那条弹拍表/选照片/手动填/记充值，点卡底下展开燃气全部记录（最新版）
+- [v1.17](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/1274c0d7372d8cc8ad10b7fa1c648e482c53d522/utility/utility.apk)（2026-12-31）：下方燃气/自来水/直饮水记录每块只显示最近3条，超过折叠提示还有几条
 - [v1.16](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/b6072131c865dfd83c83972764c2042b5c074da0/utility/utility.apk)（2026-12-31）：点自来水/直饮水卡底下直接弹出每期记录面板展开全部记录，不再跳转下方记录区
 - [v1.15](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/a82d4a8b47c365dc5d92168e45535de831292fe2/utility/utility.apk)（2026-12-31）：首页状态卡加「重新扫描」，手动回看最近半年相机照片重新识别，删错记录后旧票能重新记上、已记对的不重复
 - [v1.14](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9dc6b7f9c1e0f6c0bbbfb9c1f3f09d06fdc1a0b2/utility/utility.apk)（2026-12-31）：修直饮水票识别读错，分块整行读全加互证校验
