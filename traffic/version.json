@@ -1,1 +1,1 @@
-{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.24：校准只对当月有效，跨月自动失效；本月已用不小于今日已用。修新年第一天前面显示 0.0、今114M 对不上的问题。", "versionCode": 25, "versionName": "1.24"}
+{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.25：通知间距缩回一个全角空格，今日数字不再被截断；已用满100G后前面显示整数。校准跨月失效修复保留。", "versionCode": 26, "versionName": "1.25"}
