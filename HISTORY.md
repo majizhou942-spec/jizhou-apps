@@ -97,7 +97,9 @@
 
 ## 水气记录 utility
 
-- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：微信/拼多多/支付宝通知自动记账，首页一屏压缩（最新版）
+- [v1.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：流水按月分组、修软件内拍照、水卡每期记录（最新版）
+- [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/958315b1f3a217ee12cf107abbbfbe96f2fa142f/utility/utility.apk)（2026-12-31）：首页大幅压缩一屏看完，修状态卡裁切
+- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/841120fcb389e45eac998bdfbf47b28dbde91c93/utility/utility.apk)（2026-12-31）：微信/拼多多/支付宝通知自动记账，首页一屏压缩
 - [v1.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/636586beb12a2b83d444dad53e09264aa25cd5b9/utility/utility.apk)（2026-12-31）：首页按设计图重做：燃气橙卡、水蓝卡并排、状态卡、大按钮
 - [v1.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/f1aa2f9fb1d6a0b6a58c26d58c09a8e2b3e4dc48/utility/utility.apk)（2026-12-31）：只扫相机文件夹，去掉截图入口，水卡余额大字
 - [v1.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/56e5a9d0562708d56b32aa6a0540bfa23b136b64/utility/utility.apk)（2026-12-31）：相册自动捕捉自动记账，首页界面简化
