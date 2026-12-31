@@ -1,1 +1,1 @@
-{"versionCode":5,"versionName":"1.4","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.4：自动捕捉只扫相机文件夹（DCIM/Camera），去掉截图扫描与燃气截图余额识别，手动菜单去掉截图读余额/扫描新截图；自来水/直饮水卡大字显示余额/应交、本期用量水费、今年累计。自动记账、后台监听不变。"}
+{"versionCode":6,"versionName":"1.5","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.5：首页按设计图重做——顶部标题、燃气暖橙渐变大卡（余额大字、右上表数+气价、今日/本月/今年用量三列）、自来水/直饮水并排蓝卡（余额大字、本期用量/今年累计/单价）、自动记账状态白卡、蓝色手动记一笔大按钮、底部导航。自动捕捉只扫相机、自动记账、后台监听、手动菜单10项不变。"}
