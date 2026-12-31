@@ -1,1 +1,1 @@
-{"versionCode":19,"versionName":"1.18","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.18：燃气卡点击与水卡一致——点燃气卡上面箭头那条弹拍表读数/选表照片/手动填写/记充值菜单，点卡底下直接展开燃气全部记录（长按改/删）；原点燃气卡跳用量图去掉，图表仍在下方、底部统计仍跳图表。"}
+{"versionCode":20,"versionName":"1.19","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.19：去掉下方重复记录区——上面燃气/自来水/直饮水卡点底下已展开全部记录，下方燃气记录大块和水左右小块整块去掉，页面变短；底部导航「账单」改跳支付记账卡；记录长按改/删在卡片展开面板里保留。"}
