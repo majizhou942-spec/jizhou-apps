@@ -6,7 +6,8 @@
 
 ## 晨报 morning
 
-- [v7.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：时间前面红色数字更清晰，其他未动（最新版）
+- [v7.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：班次三色全软件统一——白班淡金、夜班正蓝、休息鲜绿，白底深色版，黄色休息字不变（最新版）
+- [v7.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/bc4024bfeb3141acf4c5bb00959c64c4d81ad052/morning/morning.apk)（2026-12-31）：时间前面红色数字更清晰，其他未动
 - [v7.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/8532000336acb4648f819fdf470b649fda84d36d/morning/morning.apk)（2026-12-31）：日历同步可手动开关提醒（前一天晚上/当天早上/上班前1小时/自定义，休息默认不提醒）
 - [v7.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/ebe8f28b3e06b3be0a3d9f9d1b6e9ee2c1f3f1c4/morning/morning.apk)（2026-12-31）：修复手动调整被生成预览覆盖；9月表右边框被裁整表左移一列、周末绿底判班
 - [v7.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/b481d3c2bbab1a20a53d89e7ae0be3cbc60d6b35/morning/morning.apk)（2026-12-31）：修复日历选择弹窗看不到列表
