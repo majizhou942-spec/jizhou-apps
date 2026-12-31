@@ -1,1 +1,1 @@
-{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.20：通知文案剩/已/今各一字，三项中间隔一个全角空格，间距收小。", "versionCode": 21, "versionName": "1.20"}
+{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.22：通知文案已用统一 GB 一位小数、不用 MB，如 0.0/180G　今3M，今日保持紧凑格式。", "versionCode": 23, "versionName": "1.22"}
