@@ -1,1 +1,1 @@
-{"versionCode":8,"versionName":"1.7","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk","notes":"视频解析 v1.7：按原版重建，功能与文案不变。因换了签名，旧版需先卸载再装这一版（抖音登录需重登），之后恢复应用内更新。"}
+{"versionCode":9,"versionName":"1.8","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk","notes":"视频解析 v1.8：去掉抖音主页批量（登录入口和主页收集全删），只留抖音/X/Instagram单个作品解析。"}
