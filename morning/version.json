@@ -1,1 +1,1 @@
-{"versionCode": 60, "versionName": "7.3", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v7.3：日历同步可手动开关提醒——同步时先弹提醒设置（默认关、记住上次选择），打开可选前一天晚上8:00/当天早上7:00/上班前1小时（白班7:00、夜班19:00）/自定义时间，休息日默认不提醒（可单独打开）；关提醒时与以前完全一致，重复同步提醒一并替换不叠加。其他功能未动。"}
+{"versionCode": 61, "versionName": "7.4", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk", "notes": "晨报 v7.4：时间前面红色数字更清晰。"}
