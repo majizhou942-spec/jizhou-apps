@@ -1,1 +1,1 @@
-{"versionCode":14,"versionName":"1.13","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.13：下方记录区和上面同结构——燃气记录整宽一大块，自来水记录、直饮水记录左右并排两个小块。"}
+{"versionCode":15,"versionName":"1.14","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.14：修直饮水票识别读错——分块整行读全，用量/指数/水费/余额/抄表日期不再读成半截，解析加互证校验。"}
