@@ -124,4 +124,5 @@
 
 ## 吉宙流量 traffic
 
-- [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：首版，本月移动流量已用/剩余（180G每月1号重置可改可校准）、每软件排行、通知栏置顶显示剩余、低流量提醒（最新版）
+- [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：每软件排行默认只显示前10个，展开全部/收起折叠（最新版）
+- [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/286ab07267570fd0a2e2758140f622dc183df8b3/traffic/traffic.apk)（2026-12-31）：首版，本月移动流量已用/剩余（180G每月1号重置可改可校准）、每软件排行、通知栏置顶显示剩余、低流量提醒
