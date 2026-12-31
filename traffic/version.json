@@ -1,1 +1,1 @@
-{"apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk","notes":"吉宙流量 v1.4：清后台自动拉回置顶通知，一加请开自启动和电池不限制。","versionCode":5,"versionName":"1.4"}
+{"versionCode":7,"versionName":"1.6","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk","notes":"吉宙流量 v1.6：修软件内更新下载到旧包，防缓存加下载后校验版本；含清后台加强拉回。"}
