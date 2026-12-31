@@ -1,1 +1,1 @@
-{"versionCode":2,"versionName":"1.1","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.1：新增水费记录，自来水和直饮水分别记，拍水费票自动识别本期水量/水费/余额；燃气功能不变。"}
+{"versionCode":4,"versionName":"1.3","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.3：首页简化——燃气大卡+自来水/直饮水两卡+自动记账状态（上次扫描/待确认条数），拍表/选图/截图/手动填收进「手动记一笔」兜底；自动捕捉、自动记账、后台监听不变。"}
