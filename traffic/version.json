@@ -1,1 +1,1 @@
-{"versionCode":11,"versionName":"1.10","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk","notes":"吉宙流量 v1.10：通知一行三样全显示，去掉箭头占位、整数G、字号13sp，剩余/已用/今日不截断；展开详情不变。"}
+{"apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk","notes":"吉宙流量 v1.11：通知卡片变窄一行，标准通知标题一行剩/已用/今日、无正文。","versionCode":12,"versionName":"1.11"}
