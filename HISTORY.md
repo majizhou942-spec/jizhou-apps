@@ -93,7 +93,10 @@
 
 ## 排班日历 shiftcal
 
-- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：改名「排班日历」；桌面小组件底图全透明（最新版）
+- [v1.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：小组件标题精简为月日+星期，不再省略号折叠，字号不变（最新版）
+- v1.8（2026-12-31）：一周顺序周日排最前、周六最后（日一二三四五六）（未单独发布，并入 v1.9）
+- [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/ffad6d8e14e365347de430d41ac9c4904cfc2c7a/shiftcal/shiftcal.apk)（2026-12-31）：小组件标题深藏青、周六周日红色、文字加白阴影，白云壁纸上看得清
+- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/5dd94aeea4e18d65d1789efcf1b0dbb349873e23/shiftcal/shiftcal.apk)（2026-12-31）：改名「排班日历」；桌面小组件底图全透明
 
 ## 水气记录 utility
 
