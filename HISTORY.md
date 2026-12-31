@@ -165,9 +165,3 @@
 - [v1.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/73042967f9b96aa300ba8947ba6da81801364e69/traffic/traffic.apk)（2026-12-31）：修检查更新误报
 - [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/8ca41338ae8cb6c7e8c38e37f2f754f24932df2b/traffic/traffic.apk)（2026-12-31）：每软件排行默认只显示前10个，展开全部/收起折叠
 - [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/286ab07267570fd0a2e2758140f622dc183df8b3/traffic/traffic.apk)（2026-12-31）：首版，本月移动流量已用/剩余（180G每月1号重置可改可校准）、每软件排行、通知栏置顶显示剩余、低流量提醒
-
-## 吉宙翻译 translate
-
-- [v1.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/translate/translate.apk)（2027-01-01）：修字幕没识别到（去 FLAG_SECURE 黑框、黄框透明、译文条跟框、诊断显示）
-- v1.1（2027-01-01）：修字幕模式无译文，翻译改国内直连不用 VPN（发布提交直链待补）
-- v1.0（2027-01-01）：首版，悬浮球截屏翻译+视频字幕模式+粘贴/分享翻译（发布提交直链待补）
