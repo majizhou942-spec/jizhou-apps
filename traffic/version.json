@@ -1,1 +1,1 @@
-{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.23：通知文案间距加宽，前面斜杠和后面今两个全角空格隔开，如 0.0/180G　　今85M。", "versionCode": 24, "versionName": "1.23"}
+{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.24：校准只对当月有效，跨月自动失效；本月已用不小于今日已用。修新年第一天前面显示 0.0、今114M 对不上的问题。", "versionCode": 25, "versionName": "1.24"}
