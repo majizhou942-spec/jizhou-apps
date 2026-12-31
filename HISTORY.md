@@ -87,7 +87,8 @@
 
 ## 图标包 iconpack
 
-- [v2.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/iconpack/iconpack.apk)（最新，2027-01-01）：只改QQ浏览器/美团/支付宝/Muse 4 图标，QQ照原版蓝弧、美团细字、支付宝去蓝块、Muse官方玩偶图
+- [v2.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/iconpack/iconpack.apk)（最新，2027-01-01）：新增13个透明图标（QQ/快手/百度网盘/夸克/游戏助手/翻译/OPPO健康/中国移动/电话本/吉宙视频解析/抖下载/提取喵/小布记忆），共40个
+- v2.8（直链待补，2027-01-01）：只改QQ浏览器/美团/支付宝/Muse 4 图标，QQ照原版蓝弧、美团细字、支付宝去蓝块、Muse官方玩偶图
 - v2.7（直链待补，2027-01-01）：重做QQ浏览器/Muse/短信/美团 4 图标，美团团字完整
 - v2.6（直链待补，2027-01-01）：重做相机/Muse/阅读/计算器/今日水印/QQ浏览器/相册 7 图标，边缘干净
 - v2.5（直链待补，2027-01-01）：27 图标照原版高清图标抠标志线条，边缘优化无残留
