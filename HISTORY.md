@@ -132,7 +132,8 @@
 
 ## 吉宙流量 traffic
 
-- [v1.22](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案已用统一 GB 一位小数、不用 MB，如 0.0/180G　今3M（最新版）
+- [v1.23](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案间距加宽，前面斜杠和后面今两个全角空格隔开，如 0.0/180G　　今85M（最新版）
+- v1.22（2027-01-01）：通知文案已用统一 GB 一位小数、不用 MB，如 0.0/180G　今3M（发布提交直链待补）
 - v1.21（2027-01-01）：通知文案改斜杠格式，已用/总量 全角空格 今今日，如 0M/180G　今3M（发布提交直链待补）
 - [v1.20](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/825a1ba75b49915687839cc8210356d95ebb409c/traffic/traffic.apk)（2027-01-01）：通知文案剩/已/今各一字，三项中间隔一个全角空格，间距收小
 - v1.19（2027-01-01）：通知类别改 CATEGORY_ALARM 提排名（发布提交直链待补）
