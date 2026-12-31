@@ -134,7 +134,8 @@
 
 ## 吉宙流量 traffic
 
-- [v1.29](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案间距半个字宽 EN SPACE，如 0.1G/180G\u2002今127M（最新版）
+- [v1.30](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：图标换上下箭头流量图标（蓝底白箭头），桌面和通知小图标都换（最新版）
+- [v1.29](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/31ff8f5c87c2f112e942e71659dcfc9c86459de6/traffic/traffic.apk)（2027-01-01）：通知文案间距半个字宽 EN SPACE，如 0.1G/180G\u2002今127M
 - v1.28（2027-01-01）：通知前面加单位G、间距一个字宽 EM SPACE（发布提交直链待补）
 - v1.27（2027-01-01）：通知间距 EM+EN SPACE 一个半字宽（发布提交直链待补）
 - v1.26（2027-01-01）：通知间距一个半字宽全角+半角（发布提交直链待补）
