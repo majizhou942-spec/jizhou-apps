@@ -132,7 +132,8 @@
 
 ## 吉宙流量 traffic
 
-- [v1.12](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案加分隔点，剩/已用/今日三个中间加点（最新版）
+- [v1.13](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案去分隔点，空格隔开（最新版）
+- [v1.12](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/118fcdd18c63cf1721a0f76dc007d6703087ade0/traffic/traffic.apk)（2026-12-31）：通知文案加分隔点，剩/已用/今日三个中间加点
 - [v1.11](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/dc49e418c4c62d44706a2bb04bd8d62be32b2a39/traffic/traffic.apk)（2026-12-31）：通知卡片变窄一行，标准通知标题一行无正文
 - [v1.10](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/d599f57c6642ebfcd43594690e85875deb0bcc9e/traffic/traffic.apk)（2026-12-31）：通知一行三样全显示，去箭头占位、整数G、13sp
 - v1.9（2026-12-31）：通知一行文案缩短（发布提交哈希未拿到，历史直链待补）
