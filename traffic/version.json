@@ -1,1 +1,1 @@
-{"versionCode":9,"versionName":"1.8","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk","notes":"吉宙流量 v1.8：通知栏置顶卡片往窄收、只显示一行「流量还剩 X G · 本月已用 X · 今日 X」，展开看本月已用/套餐/今日详情；无声、优先级不变。"}
+{"versionCode":10,"versionName":"1.9","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk","notes":"吉宙流量 v1.9：通知一行文案缩短为「剩 X · 已用 X · 今日 X」，字号调小、数字紧凑，整行显示全不省略；展开详情不变。"}
