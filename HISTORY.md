@@ -93,7 +93,8 @@
 
 ## 排班日历 shiftcal
 
-- [v1.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：小组件标题精简为月日+星期，不再省略号折叠，字号不变（最新版）
+- [v1.10](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：设置区加「检查更新」按钮，软件内可查新版下载安装（最新版）
+- [v1.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9912739a3ad2f11f023a82a168fbcbaa2df288a6/shiftcal/shiftcal.apk)（2026-12-31）：小组件标题精简为月日+星期，不再省略号折叠，字号不变
 - v1.8（2026-12-31）：一周顺序周日排最前、周六最后（日一二三四五六）（未单独发布，并入 v1.9）
 - [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/ffad6d8e14e365347de430d41ac9c4904cfc2c7a/shiftcal/shiftcal.apk)（2026-12-31）：小组件标题深藏青、周六周日红色、文字加白阴影，白云壁纸上看得清
 - [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/5dd94aeea4e18d65d1789efcf1b0dbb349873e23/shiftcal/shiftcal.apk)（2026-12-31）：改名「排班日历」；桌面小组件底图全透明
@@ -127,5 +128,6 @@
 
 ## 吉宙流量 traffic
 
-- [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：每软件排行默认只显示前10个，展开全部/收起折叠（最新版）
+- [v1.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：修检查更新误报（最新版）
+- [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/8ca41338ae8cb6c7e8c38e37f2f754f24932df2b/traffic/traffic.apk)（2026-12-31）：每软件排行默认只显示前10个，展开全部/收起折叠
 - [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/286ab07267570fd0a2e2758140f622dc183df8b3/traffic/traffic.apk)（2026-12-31）：首版，本月移动流量已用/剩余（180G每月1号重置可改可校准）、每软件排行、通知栏置顶显示剩余、低流量提醒
