@@ -93,7 +93,8 @@
 
 ## 排班日历 shiftcal
 
-- [v1.10](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：设置区加「检查更新」按钮，软件内可查新版下载安装（最新版）
+- [v1.11](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：小组件标题和周一到周五改白色加深色描边（最新版）
+- [v1.10](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/7ced5dfd0c7415183e1dc89e1f144c3e463eddb5/shiftcal/shiftcal.apk)（2026-12-31）：设置区加「检查更新」按钮，软件内可查新版下载安装
 - [v1.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9912739a3ad2f11f023a82a168fbcbaa2df288a6/shiftcal/shiftcal.apk)（2026-12-31）：小组件标题精简为月日+星期，不再省略号折叠，字号不变
 - v1.8（2026-12-31）：一周顺序周日排最前、周六最后（日一二三四五六）（未单独发布，并入 v1.9）
 - [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/ffad6d8e14e365347de430d41ac9c4904cfc2c7a/shiftcal/shiftcal.apk)（2026-12-31）：小组件标题深藏青、周六周日红色、文字加白阴影，白云壁纸上看得清
