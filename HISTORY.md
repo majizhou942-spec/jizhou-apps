@@ -95,5 +95,10 @@
 
 - [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：改名「排班日历」；桌面小组件底图全透明（最新版）
 
+## 水气记录 utility
+
+- [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：改名「水气记录」；加自来水（3.52元/方）直饮水（0.16元/升）拍票识别记账（最新版）
+- [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9d53a34d1c1eecf34c7d7f8ef3c3f6be8d26f8a9/utility/utility.apk)（2026-12-31）：燃气记录首版：拍表/截图/手动、充值自动推算、今日/本月/今年用量余额
+
 ---
 以后每发一版，在本文件对应软件最上面加一条下载链接，并在 CHANGELOG.md 同步加一条更新说明。
