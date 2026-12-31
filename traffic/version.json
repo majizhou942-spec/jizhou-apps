@@ -1,1 +1,1 @@
-{"versionCode":7,"versionName":"1.6","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk","notes":"吉宙流量 v1.6：修软件内更新下载到旧包，防缓存加下载后校验版本；含清后台加强拉回。"}
+{"versionCode":8,"versionName":"1.7","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk","notes":"吉宙流量 v1.7：加隐藏多任务卡片开关（设置里，默认关），打开后多任务里看不到，清后台不会误清，只能点通知栏置顶或桌面图标进来；关掉恢复。"}
