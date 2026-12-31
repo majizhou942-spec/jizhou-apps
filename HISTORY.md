@@ -121,3 +121,7 @@
 
 ---
 以后每发一版，在本文件对应软件最上面加一条下载链接，并在 CHANGELOG.md 同步加一条更新说明。
+
+## 吉宙流量 traffic
+
+- [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：首版，本月移动流量已用/剩余（180G每月1号重置可改可校准）、每软件排行、通知栏置顶显示剩余、低流量提醒（最新版）
