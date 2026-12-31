@@ -1,1 +1,1 @@
-{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.28：通知前面已用加单位G（0.1G/180G），中间间距一个字宽 EM SPACE。校准跨月失效修复、满100G取整数保留，其他未动。", "versionCode": 29, "versionName": "1.28"}
+{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.29：通知中间间距改半个字宽 EN SPACE（0.1G/180G 今127M），右边时间变1分钟前不再挡住今。其他未动。", "versionCode": 30, "versionName": "1.29"}
