@@ -87,7 +87,8 @@
 
 ## 图标包 iconpack
 
-- [v2.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/iconpack/iconpack.apk)（最新，2027-01-01）：去掉皮皮虾/酷我，27 图标重画只留标志精髓，抖音/企业微信重点重画
+- [v2.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/iconpack/iconpack.apk)（最新，2027-01-01）：27 图标照原版高清图标抠标志线条，边缘优化无残留，京东/企业微信/Muse 重点修复
+- v2.4（直链待补，2027-01-01）：去掉皮皮虾/酷我，27 图标重画只留标志精髓，抖音/企业微信重点重画
 - v2.3（直链待补，2027-01-01）：29 图标高清重绘 512px，无抠图残留
 - v2.2（直链待补，2027-01-01）：原品牌图标抠底只留标志；补 Muse 包名映射
 - v2.1（直链待补，2027-01-01）：标志放大贴边+微透明底，治桌面自动垫底色
