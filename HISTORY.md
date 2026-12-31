@@ -132,7 +132,13 @@
 
 ## 吉宙流量 traffic
 
-- [v1.23](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案间距加宽，前面斜杠和后面今两个全角空格隔开，如 0.0/180G　　今85M（最新版）
+- [v1.29](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案间距半个字宽 EN SPACE，如 0.1G/180G\u2002今127M（最新版）
+- v1.28（2027-01-01）：通知前面加单位G、间距一个字宽 EM SPACE（发布提交直链待补）
+- v1.27（2027-01-01）：通知间距 EM+EN SPACE 一个半字宽（发布提交直链待补）
+- v1.26（2027-01-01）：通知间距一个半字宽全角+半角（发布提交直链待补）
+- v1.25（2027-01-01）：通知间距缩回一个全角空格、满100G取整数（发布提交直链待补）
+- v1.24（2027-01-01）：校准跨周期修复（发布提交直链待补）
+- v1.23（2027-01-01）：通知文案间距加宽，前面斜杠和后面今两个全角空格隔开，如 0.0/180G　　今85M（发布提交直链待补）
 - v1.22（2027-01-01）：通知文案已用统一 GB 一位小数、不用 MB，如 0.0/180G　今3M（发布提交直链待补）
 - v1.21（2027-01-01）：通知文案改斜杠格式，已用/总量 全角空格 今今日，如 0M/180G　今3M（发布提交直链待补）
 - [v1.20](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/825a1ba75b49915687839cc8210356d95ebb409c/traffic/traffic.apk)（2027-01-01）：通知文案剩/已/今各一字，三项中间隔一个全角空格，间距收小
