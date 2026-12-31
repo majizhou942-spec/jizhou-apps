@@ -1,1 +1,1 @@
-{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.14：通知文案三项全角空格隔开一个字符宽。", "versionCode": 15, "versionName": "1.14"}
+{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.15：通知文案间距改回半角空格，全角空格太宽今日截断。", "versionCode": 16, "versionName": "1.15"}
