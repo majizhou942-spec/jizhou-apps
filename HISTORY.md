@@ -132,7 +132,8 @@
 
 ## 吉宙流量 traffic
 
-- [v1.10](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知一行三样全显示，去箭头占位、整数G、13sp（最新版）
+- [v1.11](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知卡片变窄一行，标准通知标题一行无正文（最新版）
+- [v1.10](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/d599f57c6642ebfcd43594690e85875deb0bcc9e/traffic/traffic.apk)（2026-12-31）：通知一行三样全显示，去箭头占位、整数G、13sp
 - v1.9（2026-12-31）：通知一行文案缩短（发布提交哈希未拿到，历史直链待补）
 - [v1.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/0170c50f58da5f54c14483051272cbe2ad287329/traffic/traffic.apk)（2026-12-31）：通知栏卡片只显示一行，展开看详情
 - [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/0111fafe6686dd79803db1b3ba291570fc915e6c/traffic/traffic.apk)（2026-12-31）：加隐藏多任务卡片开关，打开后只能点通知栏或桌面图标进来
