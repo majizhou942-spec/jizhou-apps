@@ -64,7 +64,8 @@
 
 ## 视频解析 videoparse
 
-- [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk)（最新）：重建版：抖音/X/Instagram 解析下载（最新版）
+- [v1.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk)（最新）：去掉主页批量，只留单个作品解析（最新版）
+- v1.7（发布提交直链待补）：重建版：抖音/X/Instagram 解析下载（含主页批量）
 - [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/cb60f52911db4be8544125376f4c21d1b3ba8585/videoparse/videoparse.apk)（2026-12-29）：原版
 - [v1.5](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/75a398627b01d804a0ee479cb48489744a58ecfb/videoparse/videoparse.apk)（2026-12-29）：原版
 
