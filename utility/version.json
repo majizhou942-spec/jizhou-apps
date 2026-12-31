@@ -1,1 +1,1 @@
-{"versionCode":6,"versionName":"1.5","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.5：首页按设计图重做——顶部标题、燃气暖橙渐变大卡（余额大字、右上表数+气价、今日/本月/今年用量三列）、自来水/直饮水并排蓝卡（余额大字、本期用量/今年累计/单价）、自动记账状态白卡、蓝色手动记一笔大按钮、底部导航。自动捕捉只扫相机、自动记账、后台监听、手动菜单10项不变。"}
+{"versionCode":7,"versionName":"1.6","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.6：加支付自动记账——微信/拼多多/支付宝付款收款退款通知自动记流水（标来源、分类可改、跨来源去重），首页记账卡看今日/本月支出，设置里开通知读取权限。首页一屏化：燃气卡压缩去掉查看详情、水卡状态卡收紧。"}
