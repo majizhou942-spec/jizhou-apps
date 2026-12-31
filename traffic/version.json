@@ -1,1 +1,1 @@
-{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.25：通知间距缩回一个全角空格，今日数字不再被截断；已用满100G后前面显示整数。校准跨月失效修复保留。", "versionCode": 26, "versionName": "1.25"}
+{"apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk", "notes": "吉宙流量 v1.28：通知前面已用加单位G（0.1G/180G），中间间距一个字宽 EM SPACE。校准跨月失效修复、满100G取整数保留，其他未动。", "versionCode": 29, "versionName": "1.28"}
