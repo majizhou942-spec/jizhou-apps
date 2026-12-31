@@ -132,7 +132,8 @@
 
 ## 吉宙流量 traffic
 
-- [v1.16](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案标签各留一字，剩/已/今全角空格隔开（最新版）
+- [v1.17](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：通知文案剩/已/今各一字，三项中间隔两个全角空格（最新版）
+- v1.16（2027-01-01）：通知文案标签各留一字，剩/已/今全角空格隔开（发布提交直链待补）
 - v1.15（2027-01-01）：通知文案间距改回半角空格，全角空格太宽今日截断（发布提交直链待补）
 - [v1.14](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/349be738f61edf6affceebe1fc2b613c07420c02/traffic/traffic.apk)（2027-01-01）：通知文案三项全角空格隔开一个字符宽
 - [v1.13](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/833af0f7f01ea087da65aab4f1faf4da41cf4e9c/traffic/traffic.apk)（2026-12-31）：通知文案去分隔点，空格隔开
