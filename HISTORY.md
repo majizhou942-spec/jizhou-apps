@@ -168,4 +168,5 @@
 
 ## 吉宙翻译 translate
 
-- [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/translate/translate.apk)（2027-01-01）：首版，悬浮球截屏翻译+视频字幕模式+粘贴/分享翻译
+- [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/translate/translate.apk)（2027-01-01）：修字幕模式无译文，翻译改国内直连不用 VPN
+- v1.0（2027-01-01）：首版，悬浮球截屏翻译+视频字幕模式+粘贴/分享翻译（发布提交直链待补）
