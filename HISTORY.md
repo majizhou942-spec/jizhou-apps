@@ -91,5 +91,9 @@
 - [v1.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/36f5edb58261646ca9ba7309f03da78a1639bf38/iconpack/iconpack.apk)（2026-12-30）：修复选择页不显示 Muse 图标
 - [v1.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/91ac2f922dc3292e5ac8aea736277420abc4382b/iconpack/iconpack.apk)（2026-12-30）：新增 Muse 图标；软件内更新
 
+## 排班日历 shiftcal
+
+- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：改名「排班日历」；桌面小组件底图全透明（最新版）
+
 ---
 以后每发一版，在本文件对应软件最上面加一条下载链接，并在 CHANGELOG.md 同步加一条更新说明。
