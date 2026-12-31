@@ -93,7 +93,8 @@
 
 ## 排班日历 shiftcal
 
-- [v1.11](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：小组件标题和周一到周五改白色加深色描边（最新版）
+- [v1.12](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/shiftcal/shiftcal.apk)（最新）：每天底下加农历，小组件和整月日历都显示（最新版）
+- [v1.11](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/dcdabf7b60cba48f5c2e9a5eacdb6fbfc3b53e7b/shiftcal/shiftcal.apk)（2026-12-31）：小组件标题和周一到周五改白色加深色描边
 - [v1.10](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/7ced5dfd0c7415183e1dc89e1f144c3e463eddb5/shiftcal/shiftcal.apk)（2026-12-31）：设置区加「检查更新」按钮，软件内可查新版下载安装
 - [v1.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/9912739a3ad2f11f023a82a168fbcbaa2df288a6/shiftcal/shiftcal.apk)（2026-12-31）：小组件标题精简为月日+星期，不再省略号折叠，字号不变
 - v1.8（2026-12-31）：一周顺序周日排最前、周六最后（日一二三四五六）（未单独发布，并入 v1.9）
@@ -129,6 +130,8 @@
 
 ## 吉宙流量 traffic
 
-- [v1.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：修检查更新误报（最新版）
+- [v1.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：清后台自动拉回置顶通知（最新版）
+- [v1.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/4f686fcae3692b4ef1d804f86e69a792580d2e75/traffic/traffic.apk)（2026-12-31）：通知置顶优先级拉满
+- [v1.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/73042967f9b96aa300ba8947ba6da81801364e69/traffic/traffic.apk)（2026-12-31）：修检查更新误报
 - [v1.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/8ca41338ae8cb6c7e8c38e37f2f754f24932df2b/traffic/traffic.apk)（2026-12-31）：每软件排行默认只显示前10个，展开全部/收起折叠
 - [v1.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/286ab07267570fd0a2e2758140f622dc183df8b3/traffic/traffic.apk)（2026-12-31）：首版，本月移动流量已用/剩余（180G每月1号重置可改可校准）、每软件排行、通知栏置顶显示剩余、低流量提醒
