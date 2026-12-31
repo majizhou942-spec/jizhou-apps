@@ -87,7 +87,8 @@
 
 ## 图标包 iconpack
 
-- [v2.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/iconpack/iconpack.apk)（最新，2027-01-01）：照旧版补图标包识别声明，单个换图标恢复
+- [v2.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/iconpack/iconpack.apk)（最新，2027-01-01）：标志放大贴边+微透明底，治桌面自动垫底色
+- v2.0（直链待补，2027-01-01）：照旧版补图标包识别声明，单个换图标恢复
 - v1.9（直链待补，2027-01-01）：加图标包标准支持，29 个透明图标带名字
 - v1.8（直链待补，2027-01-01）：吉宙透明图标，29 个常用软件透明底图标带名字，保存到相册/分享换桌面图标
 - v1.7（直链待补）：修复编辑图标选择器中 Muse 头像不显示
