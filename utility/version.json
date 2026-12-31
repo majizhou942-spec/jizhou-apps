@@ -1,1 +1,1 @@
-{"versionCode":11,"versionName":"1.10","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.10：底部导航图标文字对齐，不再高低不一；含 v1.9 水费票去重，同一张票不再记两遍，打开软件自动清理重复记录。"}
+{"versionCode":12,"versionName":"1.11","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.11：首页下方水费记录拆成自来水记录、直饮水记录两张卡分开看；修每期记录面板里长按修改/删除没反应，删完会提示并刷新列表，全部流水改分类/删除一并修好。"}
