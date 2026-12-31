@@ -132,7 +132,8 @@
 
 ## 吉宙流量 traffic
 
-- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：修更新下载旧包（防缓存+下载后校验版本），含清后台加强拉回（最新版）
+- [v1.7](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/traffic/traffic.apk)（最新）：加隐藏多任务卡片开关，打开后只能点通知栏或桌面图标进来（最新版）
+- [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/8640119e48188f96adef01c40811ce66f4adbc06/traffic/traffic.apk)（2026-12-31）：修更新下载旧包（防缓存+下载后校验版本），含清后台加强拉回
 - v1.5（未单独发布，并入 v1.6）：清后台加强拉回，周期任务+精确闹钟双兜底
 - [v1.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/112efe76ed06877a75bd012a9a12854e309a5e0e/traffic/traffic.apk)（2026-12-31）：清后台自动拉回置顶通知
 - [v1.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/4f686fcae3692b4ef1d804f86e69a792580d2e75/traffic/traffic.apk)（2026-12-31）：通知置顶优先级拉满
