@@ -122,7 +122,8 @@
 
 ## 水气记录 utility
 
-- [v1.22](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：修燃气识别残缺值记错，多切块佐证选完整表数，位数不对/差太多转待确认不直记（最新版）
+- [v1.23](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：修打开慢，界面先显示、扫描后台低优先级，只查水位后新照片走索引，照片采样解码（最新版）
+- v1.22（直链待补，2027-01-01）：修燃气识别残缺值记错，多切块佐证选完整表数，位数不对/差太多转待确认不直记
 - v1.21（直链待补，2027-01-01）：修自动扫描漏检（失败保留重试、水位不越过未处理、超量按旧到新扫）和重复跳出（同一张/同一表数只记一次只弹一次），表数超范围转待确认
 - v1.20（直链待补，2026-12-31）：「手动记一笔」菜单改九宫格，一排三个、图标在上文字在下
 - [v1.19](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/341f7e587299421e0342e728c155ea93fd2b4d90/utility/utility.apk)（2026-12-31）：去掉下方重复记录区，上面卡片点开看全部记录；底部账单改跳支付记账卡
