@@ -1,1 +1,1 @@
-{"versionCode": 23, "versionName": "1.22", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk", "notes": "水气记录 v1.22：修燃气表识别把残缺值记错（如534.928切掉首位读成34.928）——多切块佐证选最可信的完整表数，残缺值只当佐证；位数与上次对不上、小数不是3位、单块佐证、与上次差太多的不自动记，转待确认核对。"}
+{"versionCode": 24, "versionName": "1.23", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk", "notes": "水气记录 v1.23：修打开慢——界面先显示，扫描延迟后台低优先级跑不抢首帧；只查水位（时间+照片ID）之后的新照片、路径等值/前缀匹配走索引，相机文件夹600多张旧照片不再逐行遍历；照片采样降尺寸再识别，不再全尺寸解码。识别、去重、记账规则未动。"}
