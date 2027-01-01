@@ -1,1 +1,1 @@
-{"versionCode":22,"versionName":"1.21","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk","notes":"水气记录 v1.21：修自动扫描漏检和重复跳出——识别失败保留重试不再永久漏扫，新照片多时按旧到新扫不跳过，同一张照片/同一表数只记一次只弹一次，表数与上次差太多转待确认不静默丢。"}
+{"versionCode": 23, "versionName": "1.22", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk", "notes": "水气记录 v1.22：修燃气表识别把残缺值记错（如534.928切掉首位读成34.928）——多切块佐证选最可信的完整表数，残缺值只当佐证；位数与上次对不上、小数不是3位、单块佐证、与上次差太多的不自动记，转待确认核对。"}
