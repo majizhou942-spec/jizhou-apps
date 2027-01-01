@@ -122,7 +122,8 @@
 
 ## 水气记录 utility
 
-- [v1.20](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：「手动记一笔」菜单改九宫格，一排三个、图标在上文字在下（最新版）
+- [v1.21](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：修自动扫描漏检（失败保留重试、水位不越过未处理、超量按旧到新扫）和重复跳出（同一张/同一表数只记一次只弹一次），表数超范围转待确认（最新版）
+- v1.20（直链待补，2026-12-31）：「手动记一笔」菜单改九宫格，一排三个、图标在上文字在下
 - [v1.19](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/341f7e587299421e0342e728c155ea93fd2b4d90/utility/utility.apk)（2026-12-31）：去掉下方重复记录区，上面卡片点开看全部记录；底部账单改跳支付记账卡
 - [v1.18](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/8afdffda850efe84369e06a5a7d8c6ea9425712a/utility/utility.apk)（2026-12-31）：燃气卡点击与水卡一致，点箭头那条弹拍表/选照片/手动填/记充值，点卡底下展开燃气全部记录
 - [v1.17](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/1274c0d7372d8cc8ad10b7fa1c648e482c53d522/utility/utility.apk)（2026-12-31）：下方燃气/自来水/直饮水记录每块只显示最近3条，超过折叠提示还有几条
