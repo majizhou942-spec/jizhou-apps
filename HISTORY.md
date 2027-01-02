@@ -63,8 +63,8 @@
 ## 本地剪辑 localedit
 
 
-- [v6.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（最新，2027-01-02）：修检查更新字段名对不上刷不出新版，apk/apkUrl都认
+- [v6.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（最新，2027-01-02）：生成提速，即时预览不重复渲染、默认1080P、静态层缓存
+- [v6.2](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（2027-01-02）：修检查更新字段名对不上刷不出新版，apk/apkUrl都认
 - [v6.1](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（2027-01-02）：新增04 3D立体相册，01/02/03/04成套
 - [v6.0](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（2027-01-02）：01卡点光束/拍照强声/音乐拍点三者同点，含03四宫格01/02/03成套
 - [v5.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（2027-01-02）：新增03四宫格，01/02/03成套，更新模板防缓存
-- [v5.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（2027-01-02）：新增01拍照卡点编号重排、框架JSON导入、微调不跳、白底填满、人物层自动抠像
