@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "6.2",
+  "versionCode": 66,
+  "versionName": "6.3",
   "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk",
   "apkUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk",
-  "notes": "本地剪辑 v6.2：修软件里检查更新永远刷不出新版——发布清单下载地址字段叫 apk，旧版只读 apkUrl 读到空误报已经是最新版。现 apk/apkUrl 两种字段都认、都没有用固定地址兜底，清单也两个字段都写，旧版在软件里就能更新到这版。模板01/02/03/04不变。"
+  "notes": "本地剪辑 v6.3：生成提速（10张两三分钟主因查清：选好照片先渲一遍预览文件、保存再渲一遍等于等两次；照片大多2K自动默认2K像素量1.78倍；每帧静态背景重复画5到16遍）。现选好直接即时播放预览、点保存才渲一次；默认1080P更快、2K在微调里手动选；01模糊主轨/02粒子画中画静态帧/03描边/04发光只合成一次缓存、04变清晰16遍改2遍；抠像和底图与渲染并行、画到哪段等哪段。模板01/02/03/04不变，效果不变。"
 }
