@@ -1,16 +1,30 @@
 {
   "templates": [
     {
+      "id": "photo01",
+      "name": "01拍照卡点",
+      "type": "photo",
+      "category": "常规",
+      "number": 1,
+      "version": 1,
+      "desc": "横版拍照卡点：每张1.2秒，前半滑片滑动入场带运动模糊，中点光束闪+拍照音效，后半画中画白边小卡缩小60到55旋转-3度、主轨模糊，照片张数不限，带音乐，不加文字",
+      "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo01.zip",
+      "sha256": "707bdb981fa52f78f7b463ab4759bbb4ae4c5fa977114131e04c834fd0e70819",
+      "orientation": "landscape"
+    },
+    {
       "id": "photo02",
       "name": "02横条横推拼贴",
       "type": "photo",
       "category": "常规",
       "number": 2,
-      "version": 1,
+      "version": 3,
       "desc": "横版横条横推拼贴：四段横条一条条横推进去每条不同照片脸完整露出、粒子穿梭形变缩小红字、三层关键帧放大移右上回中间、画中画交叉震动放大铺满、后段快切甩镜，带原音乐，文字可改可删",
       "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo02.zip",
-      "sha256": "cfbaeadc168c6ebaf1c29d8cd2420d633f9039ac8219fac1193e9e90439989e1",
-      "orientation": "landscape"
+      "sha256": "c50f95443093b28d8e36c7d41863f7afe1010a8b3c68d5305f2929df93a058df",
+      "orientation": "landscape",
+      "needLandscape": 27,
+      "needPortrait": 0
     }
   ]
 }
