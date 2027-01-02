@@ -1,6 +1,15 @@
-{"templates":[
- {"id":"photo01","name":"横滑推近卡点","type":"photo","category":"常规","number":1,"version":1,
-  "desc":"横屏照片横滑推入、缓慢推近，带原音乐",
-  "packUrl":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo01.zip",
-  "sha256":"099304d09b194d05a21af6120f84dc1eb475345e90e1da65f992f955c5e45d6b"}
-]}
+{
+  "templates": [
+    {
+      "id": "photo01",
+      "name": "01横滑推近卡点",
+      "type": "photo",
+      "category": "常规",
+      "number": 1,
+      "version": 1,
+      "desc": "横屏照片横滑推入、缓慢推近，带原音乐",
+      "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo01.zip",
+      "sha256": "099304d09b194d05a21af6120f84dc1eb475345e90e1da65f992f955c5e45d6b"
+    }
+  ]
+}
