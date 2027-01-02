@@ -1,6 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "6.1",
+  "versionCode": 65,
+  "versionName": "6.2",
   "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk",
-  "notes": "本地剪辑 v6.1：新增照片模板04「04 3D立体相册」（竖版3:4，每张3.25秒前1.1秒变清晰白框取景标记，后段深蓝星空大梯形照片平面向后倒、抠像人物从前面突出边缘发光星光滤色，闪墨压黑转场，选6张与样品一致带原音乐不加文字）；01/02/03/04成套。更新软件后再点更新模板下载04。"
+  "apkUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk",
+  "notes": "本地剪辑 v6.2：修软件里检查更新永远刷不出新版——发布清单下载地址字段叫 apk，旧版只读 apkUrl 读到空误报已经是最新版。现 apk/apkUrl 两种字段都认、都没有用固定地址兜底，清单也两个字段都写，旧版在软件里就能更新到这版。模板01/02/03/04不变。"
 }
