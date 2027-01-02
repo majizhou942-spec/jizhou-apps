@@ -52,11 +52,11 @@
 
 ## 水气记录 utility
 
-- [v1.26](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新）：新拍的全部先扫、积压后台清，燃气/水识别选值重做搞准，同日待确认合并，扫描状态可见，忽略可恢复（最新版）
+- [v1.35](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/utility/utility.apk)（最新，2027-01-02）：支付记账加银行短信和京东通知不双重记；每日用量整月图选月份左右滑（最新版）
+- v1.26（直链待补，2027-01-01）：新拍的全部先扫、积压后台清，燃气/水识别选值重做搞准，同日待确认合并，扫描状态可见，忽略可恢复
 - [v1.25](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/ea500136fed126c25becf1bb072af84d0d052138/utility/utility.apk)（2027-01-01）：修燃气扫不了没反应，打开先扫燃气再扫水、待确认与扫描互不挡、粗筛漏检全图补查，升级后近3天重查一次
 - v1.24（直链待补，2027-01-01）：修扫描慢，最新先扫认出立刻显示、普通照片粗筛跳过、扫描恢复正常速度；去掉软件内拍照
 - v1.23（直链待补，2027-01-01）：修打开慢，界面先显示、扫描后台低优先级，只查水位后新照片走索引，照片采样解码
-- v1.22（直链待补，2027-01-01）：修燃气识别残缺值记错，多切块佐证选完整表数，位数不对/差太多转待确认不直记
 
 ## 本地剪辑 localedit
 
