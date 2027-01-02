@@ -4,6 +4,7 @@
 
 > **装旧版注意**：旧版版本号比新版低，**不能直接覆盖安装**，要先卸载现在的版本，再装旧版。卸载会清掉软件数据——**晨报卸载前先在编辑排班页导出排班备份**，装好再导入。平时用最新版就行，在各软件目录下载，或在软件里检查更新。
 
+
 ## 晨报 morning
 
 - [v7.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/morning/morning.apk)（最新）：修桌面卡片时间跳秒，整块时钟同源走时（最新版）
@@ -14,6 +15,7 @@
 
 ## 视频解析 videoparse
 
+- [v1.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk)（最新，2027-01-02）：下载点击反馈、相册已有不重复下、连点不重复下（最新版）
 - [v1.8](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk)（最新）：去掉主页批量，只留单个作品解析（最新版）
 - v1.7（发布提交直链待补）：重建版：抖音/X/Instagram 解析下载（含主页批量）
 - [v1.6](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/cb60f52911db4be8544125376f4c21d1b3ba8585/videoparse/videoparse.apk)（2026-12-29）：原版
@@ -60,4 +62,5 @@
 
 ## 本地剪辑 localedit
 
+- [v2.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（最新，2027-01-02）：模板版，照片/视频模板、文件夹选照片横竖优先、预览微调双指捏合旋转、1080P/2K保存（最新版）
 - [v1.18](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（最新，2027-01-02）：首次发布，本地自由剪辑照一加相册编辑器，模板栏目可更新下载（最新版）
