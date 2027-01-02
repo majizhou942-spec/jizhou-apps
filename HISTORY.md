@@ -62,6 +62,7 @@
 
 ## 本地剪辑 localedit
 
-- [v3.3](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（最新，2027-01-02）：模板02横条横推拼贴、文字可改可删、微调防误旋吸附不露黑边（最新版）
+- [v5.4](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（最新，2027-01-02）：新增01拍照卡点编号重排、框架JSON导入、微调不跳、白底填满、人物层自动抠像（最新版）
+- v3.3（2027-01-02）：模板02横条横推拼贴、文字可改可删、微调防误旋吸附不露黑边（最新版）
 - [v2.9](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（2027-01-02）：模板版，照片/视频模板、文件夹选照片横竖优先、预览微调双指捏合旋转、1080P/2K保存
 - [v1.18](https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk)（2027-01-02）：首次发布，本地自由剪辑照一加相册编辑器，模板栏目可更新下载（最新版）
