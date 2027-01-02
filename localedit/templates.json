@@ -53,6 +53,34 @@
       "orientation": "portrait",
       "needLandscape": 0,
       "needPortrait": 6
+    },
+    {
+      "id": "photo05",
+      "name": "05蒙版翻页",
+      "type": "photo",
+      "category": "常规",
+      "number": 5,
+      "version": 1,
+      "desc": "横版蒙版翻页：前半切边绕左下角拐角转动、后半绕右下角，斜片汇聚拐角快-慢-快，中间整幅卡点硬切，每翻一页0.78秒卡音乐拍点，黑影带+雨滴+广角，选10张共10.59秒与样品一致、张数可增减，带原音乐，不加文字",
+      "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo05.zip",
+      "sha256": "3a0ba0ad55a6f2cc9bacc7c4840e3c5680c20d88c02e71a80f0239e53cf09961",
+      "orientation": "landscape",
+      "needLandscape": 10,
+      "needPortrait": 0
+    },
+    {
+      "id": "photo06",
+      "name": "06闪黑弹跳卡点",
+      "type": "photo",
+      "category": "常规",
+      "number": 6,
+      "version": 1,
+      "desc": "横版闪黑弹跳卡点：每张0.5222秒定死卡拍，照片出来放大随即往里缩往后退，竖向拉伸模糊变清晰，切点闪黑压黑快露出升亮慢，选15张共7.83秒与样品一致、张数可增减，带成品原音频，不加文字",
+      "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo06.zip",
+      "sha256": "a30dc761b6cdf2ab1336afb459b578448b5fde1e954a014787d3650bc4c5f90b",
+      "orientation": "landscape",
+      "needLandscape": 15,
+      "needPortrait": 0
     }
   ]
 }
