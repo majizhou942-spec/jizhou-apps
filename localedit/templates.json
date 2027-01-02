@@ -6,10 +6,10 @@
       "type": "photo",
       "category": "常规",
       "number": 1,
-      "version": 1,
-      "desc": "横版拍照卡点：每张1.2秒，前半滑片滑动入场带运动模糊，中点光束闪+拍照音效，后半画中画白边小卡缩小60到55旋转-3度、主轨模糊，照片张数不限，带音乐，不加文字",
+      "version": 4,
+      "desc": "横版拍照卡点：每张默认1.8秒（节奏改慢），前半长条滑入带运动模糊、整幅停留，中点光束闪+拍照强声+音乐拍点三者同点，后半画中画白边小卡缩小60到55旋转-3度、主轨模糊，照片张数不限、每张时长可调，带音乐，不加文字",
       "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo01.zip",
-      "sha256": "707bdb981fa52f78f7b463ab4759bbb4ae4c5fa977114131e04c834fd0e70819",
+      "sha256": "4f9e3674f144eb253ebfe12eab619dac55231327d1cff3ac93e3933477b917cc",
       "orientation": "landscape"
     },
     {
@@ -25,6 +25,20 @@
       "orientation": "landscape",
       "needLandscape": 27,
       "needPortrait": 0
+    },
+    {
+      "id": "photo03",
+      "name": "03四宫格",
+      "type": "photo",
+      "category": "常规",
+      "number": 3,
+      "version": 1,
+      "desc": "竖版四宫格：白底前4张移到四角、左两张向左转入右两张向右转入对角错开，后面单图第一拍紫色描边抠像人物直接出现在上一张背景上、第二拍切整图，选10张与样品一致、张数可增减，带原音乐，不加文字",
+      "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo03.zip",
+      "sha256": "9ccf522361e5b0b67eba4bcf394e9b11e841e62551b4491177e2d65ea41295f0",
+      "orientation": "portrait",
+      "needLandscape": 0,
+      "needPortrait": 10
     }
   ]
 }

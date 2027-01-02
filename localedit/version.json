@@ -1,1 +1,6 @@
-{"versionCode": 57, "versionName": "5.4", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk", "notes": "本地剪辑 v5.4：新增照片模板01「01拍照卡点」（每张1.2秒滑片滑入、中点光束闪+拍照音效、白边小卡60到55旋转-3度主轨模糊，编号重排01拍照卡点02横条横推拼贴）；框架重做模板参数JSON导入，微调点照片不跳第一张、白底段整幅填满、竖版上下拖取景；人物层自动抠像（套02自动抠透明底、底下不抠）。更新软件后再点更新模板下载01。"}
+{
+  "versionCode": 63,
+  "versionName": "6.0",
+  "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/localedit.apk",
+  "notes": "本地剪辑 v6.0：模板01卡点音效对齐光束拍照那下——音乐换拍点版（每张1.8秒=2拍，中点光束/拍照强声/音乐拍点三者同点，旧音乐半拍错位和残留原快门已去掉）；含v5.9新增03四宫格，01/02/03成套。更新软件后再点更新模板下载01/02/03。"
+}
