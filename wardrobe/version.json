@@ -1,1 +1,1 @@
-{"versionCode": 3, "versionName": "1.2", "apk": "https://github.com/majizhou942-spec/jizhou-apps/releases/download/wardrobe-v1.2/wardrobe.apk", "notes": "衣橱 v1.2：修复大字体下界面挤爆，一屏装下照片、涂抹、两排预设衣服和换装按钮。选照片、涂抹衣服、点预设女装，手机本地AI换装。第一次用在软件里下载模型（推荐真实模型约4.2GB，连WiFi）。"}
+{"versionCode": 4, "versionName": "1.3", "apk": "https://github.com/majizhou942-spec/jizhou-apps/releases/download/wardrobe-v1.3/wardrobe.apk", "notes": "衣橱 v1.3：新增「自动选」一键选衣服（自动避开脸和手），预设衣服改真实照片图，照片可换可去掉，修底部黑区，模型下载解压有进度。第一次用在软件里下载模型（推荐真实模型约3.75GB，连WiFi）。"}
