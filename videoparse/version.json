@@ -1,1 +1,1 @@
-{"versionCode":9,"versionName":"1.8","apk":"https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk","notes":"视频解析 v1.8：去掉抖音主页批量（登录入口和主页收集全删），只留抖音/X/Instagram单个作品解析。"}
+{"versionCode": 10, "versionName": "1.9", "apk": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/videoparse/videoparse.apk", "notes": "视频解析 v1.9：界面优化，下载全部和每个下载选项点击有反馈（按下变色/下载中/进度/完成提示）；相册已有不重复下载并提示已经下载过了，相册删了可再下；连点下载不重复下两轮。"}
