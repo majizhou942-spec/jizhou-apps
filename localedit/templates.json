@@ -1,15 +1,15 @@
 {
   "templates": [
     {
-      "id": "photo01",
-      "name": "01横滑推近卡点",
+      "id": "photo02",
+      "name": "02横条横推拼贴",
       "type": "photo",
       "category": "常规",
-      "number": 1,
-      "version": 3,
-      "desc": "横版人物分层出场：抠像大前景+模糊背景视差，甩镜/叠化重影/闪光/暗场/黑边倾斜/光带/竖模糊/窄缝展开，带原音乐",
-      "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo01.zip",
-      "sha256": "b983db0ecb69a763991050d2ab96d11bae3cf69ce238a7ff4e0a13ad56debad4",
+      "number": 2,
+      "version": 1,
+      "desc": "横版横条横推拼贴：四段横条一条条横推进去每条不同照片脸完整露出、粒子穿梭形变缩小红字、三层关键帧放大移右上回中间、画中画交叉震动放大铺满、后段快切甩镜，带原音乐，文字可改可删",
+      "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo02.zip",
+      "sha256": "cfbaeadc168c6ebaf1c29d8cd2420d633f9039ac8219fac1193e9e90439989e1",
       "orientation": "landscape"
     }
   ]
