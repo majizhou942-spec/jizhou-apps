@@ -39,6 +39,20 @@
       "orientation": "portrait",
       "needLandscape": 0,
       "needPortrait": 10
+    },
+    {
+      "id": "photo04",
+      "name": "04 3D立体相册",
+      "type": "photo",
+      "category": "常规",
+      "number": 4,
+      "version": 1,
+      "desc": "竖版3D立体相册：每张3.25秒，前1.1秒暗模糊白框取景标记逐渐变清晰，后段深蓝星空底大梯形照片平面向后倒、抠像人物从前面突出白色边缘发光星光滤色，闪墨压黑转场，选6张与样品一致、张数可增减，带原音乐，不加文字",
+      "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo04.zip",
+      "sha256": "85deadd7cac058fdb88eab6f5c8a01446f589b30278194683b020b7b9d4d69d9",
+      "orientation": "portrait",
+      "needLandscape": 0,
+      "needPortrait": 6
     }
   ]
 }
