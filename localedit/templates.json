@@ -6,10 +6,10 @@
       "type": "photo",
       "category": "常规",
       "number": 1,
-      "version": 2,
-      "desc": "横版全效果序列：推近光晕/横滑推入/闪光/甩镜模糊/暗场色散/黑边倾斜/光带/竖模糊/窄缝展开，带原音乐",
+      "version": 3,
+      "desc": "横版人物分层出场：抠像大前景+模糊背景视差，甩镜/叠化重影/闪光/暗场/黑边倾斜/光带/竖模糊/窄缝展开，带原音乐",
       "packUrl": "https://raw.githubusercontent.com/majizhou942-spec/jizhou-apps/main/localedit/photo01.zip",
-      "sha256": "c35488cacd131f6dbd0ac496cf0e3f80da73fa63b2613872f8aef782fb779694",
+      "sha256": "b983db0ecb69a763991050d2ab96d11bae3cf69ce238a7ff4e0a13ad56debad4",
       "orientation": "landscape"
     }
   ]
